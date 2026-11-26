@@ -87,7 +87,7 @@ An agent can produce code that builds successfully but still contains architectu
 
 Some examples include:
 
-- Gemini CLI
+- Antigravity IDE
 - Claude Code
 - OpenAI Codex
 
